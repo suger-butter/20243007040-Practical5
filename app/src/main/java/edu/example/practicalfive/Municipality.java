@@ -44,6 +44,11 @@ public class Municipality extends Activity {
         visitButton.setBackgroundTintList(android.content.res.ColorStateList.valueOf(color));
         imageView.setImageResource(image);
         imageView.setContentDescription(getString(imageDescription(municipality)));
+        visitButton.setOnClickListener(v -> {
+            Intent browser = new Intent(Intent.ACTION_VIEW, Uri.parse(website));
+            try { startActivity(browser); }
+            catch (ActivityNotFoundException ex) { Toast.makeText(this, R.string.no_browser, Toast.LENGTH_LONG).show(); }
+        });
     }
     private int imageDescription(String city) {
         switch (city) {
