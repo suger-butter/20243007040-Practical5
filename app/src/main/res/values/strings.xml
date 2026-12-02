@@ -1,1 +1,15 @@
-<resources><string name="app_name">Chinese Municipalities</string></resources>
+<resources>
+<string name="app_name">Chinese Municipalities</string>
+<string name="main_title">Municipalities in China</string>
+<string name="municipality_prompt">I want to know about:</string>
+<string name="municipality_hint">Enter Beijing, Shanghai, Tianjin, or Chongqing</string>
+<string name="visit_site">Visit site</string>
+<string name="empty_error">Please enter a municipality name.</string>
+<string name="invalid_error">Please enter Beijing, Shanghai, Tianjin, or Chongqing.</string>
+<string name="no_browser">No app is available to open this website.</string>
+<string name="main_image_description">Illustration of Chinese municipalities</string>
+<string name="beijing_image_description">Beijing city view</string>
+<string name="shanghai_image_description">Shanghai city view</string>
+<string name="tianjin_image_description">Tianjin city view</string>
+<string name="chongqing_image_description">Chongqing city view</string>
+</resources>
