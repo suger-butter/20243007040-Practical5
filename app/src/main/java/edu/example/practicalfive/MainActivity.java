@@ -26,6 +26,9 @@ public class MainActivity extends Activity {
                     input.setError(getString(R.string.invalid_error));
                     return true;
                 }
+                Intent intent = new Intent(MainActivity.this, Municipality.class);
+                intent.putExtra(TextProcessor.EXTRA_MUNICIPALITY, name);
+                startActivity(intent);
                 return true;
             }
             return false;
